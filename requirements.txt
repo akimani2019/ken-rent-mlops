@@ -3,3 +3,5 @@ scikit-learn==1.10.0
 xgboost==3.4.1
 pandera==0.36.0
 skops==0.16.0
+fastapi
+uvicorn

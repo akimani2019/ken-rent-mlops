@@ -354,6 +354,23 @@ services:
     volumes:
       - ./mlflow:/mlflow
     restart: always
+  
+  # ADDED: FastAPI prediction service, Swagger UI at http://localhost:8000/docs
+  api:
+    image: kenya-rent-airflow:3.4.1      # same image as Airflow, so scikit-learn versions match the trained model
+    entrypoint: ["python", "-m", "uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    working_dir: /opt/airflow
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      PYTHONPATH: /opt/airflow
+    volumes:
+      - ./api:/opt/airflow/api
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mlflow
+    restart: on-failure
+
 
 volumes:
   postgres-db-volume:
