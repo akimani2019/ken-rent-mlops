@@ -3,3 +3,5 @@ mlflow/
 config/
 plugins/
 __pycache__/
+data/raw.csv
+data.clean.csv
