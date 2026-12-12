@@ -1,0 +1,1811 @@
+beds,type,estate,area,county,has_pool,has_dsq,furnished,all_ensuite,gated,premium_words,has_garden,amenity_count,price_ksh
+2,House,Nyari,Westlands,Nairobi,0,0,1,0,0,0,0,1,130000.0
+3,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,270000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,250000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,150000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,1,0,1,0,2,400000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,0,0,2,250000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,210000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,280000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,0,0,1,0,0,0,1,220000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,380000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,1,0,0,0,1,300000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,1,0,1,250000.0
+3,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,300000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+5,House,Gigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,420000.0
+5,Townhouse,Peponi road,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,1,0,0,0,1,250000.0
+5,House,Gigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+5,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,Bungalow,Rosslyn,Westlands,Nairobi,0,0,1,0,0,0,0,1,250000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,150000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,1,0,1,0,3,250000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,House,mukoma road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,80000.0
+3,Cottage,La-marina creekside Beach Estate,Mtwapa,Kilifi,0,0,0,0,1,0,0,1,28000.0
+4,Bungalow,Matasia,Ngong,Kajiado,0,0,0,0,0,0,0,0,45000.0
+5,Townhouse,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Bungalow,Lake View,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+8,House,Nyari blueberry,Westlands,Nairobi,1,0,0,0,0,1,0,2,400000.0
+3,House,Near Langata Hospital,Langata,Nairobi,0,1,0,0,0,0,1,2,65000.0
+4,Villa,Limuru Road,Redhill,Kiambu,0,1,0,0,0,0,0,1,185000.0
+6,Villa,Karen Bogani Road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Cottage,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,255000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,1,0,0,0,0,0,1,200000.0
+5,Townhouse,Nyari,Westlands,Nairobi,0,0,0,0,0,1,0,1,430000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,450000.0
+4,Bungalow,Bogani Road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+6,Townhouse,Algeyo Road 55,Kilimani,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,Villa,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,420000.0
+2,House,Nyari west drive,Westlands,Nairobi,0,0,1,0,0,0,0,1,140000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+4,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,Bungalow,,Ngong,Kajiado,0,0,0,0,0,0,0,0,45000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,450000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,1,0,0,0,0,0,0,1,250000.0
+5,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,650000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,310000.0
+3,House,Mombasa Road,Athi River,Machakos,0,0,0,0,0,0,0,0,40000.0
+5,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Gated community,Lavington,Nairobi,0,0,0,0,1,0,0,1,350000.0
+4,Townhouse,Gikambura,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,70000.0
+5,Townhouse,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,170000.0
+6,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+1,Cottage,Lower Kabete,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+4,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+3,Bungalow,Gikambura,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,50000.0
+3,Bungalow,Lone tree Rosslyn,Westlands,Nairobi,0,0,1,0,0,0,0,1,200000.0
+1,House,Lone tree,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+5,House,Evergreen Runda,Westlands,Nairobi,0,0,0,0,1,0,0,1,230000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,Townhouse,Paradise Lost,Westlands,Nairobi,0,0,0,0,0,0,0,0,190000.0
+2,Cottage,,Lavington,Nairobi,0,0,1,0,0,0,0,1,75000.0
+4,Bungalow,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Bungalow,Gikambura,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,50000.0
+5,Townhouse,Near Braeburn School and St Austins Academy,Lavington,Nairobi,0,0,0,0,0,0,1,1,350000.0
+5,House,,Lavington,Nairobi,1,0,0,0,1,0,0,2,450000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,1,0,1,430000.0
+4,Townhouse,Off Brookside Drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,Lower kabete road,Westlands,Nairobi,0,0,0,1,0,1,0,2,250000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,420000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,1,1,265000.0
+4,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,255000.0
+5,Villa,,Karen Hardy,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,Villa,Kikuyu Town,Kikuyu,Kiambu,0,1,0,0,0,0,0,1,75000.0
+5,Villa,,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,1,1,100000.0
+6,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,1,0,1,480000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Villa,Riverside,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+6,Townhouse,Korongo road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Karen,Miotoni,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,600000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,General Mathenge,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Karen,Nairobi,0,1,0,0,0,0,0,1,350000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,300000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,280000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,380000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,400000.0
+3,Cottage,Mukinduri Rd,Karen,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,300000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,250000.0
+4,Townhouse,Five star Meadows,Kiambu Road,Kiambu,0,0,0,1,0,0,0,1,170000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,1,0,1,450000.0
+5,House,,Thika Road,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+5,Townhouse,karen dagoreti Road,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+3,House,link road,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,Townhouse,Chuna Estate,Kitengela,Kajiado,0,0,0,0,0,0,0,0,75000.0
+3,House,Old Muthaiga road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,Bungalow,Mountain View,Westlands,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,0,2,300000.0
+4,House,kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,265000.0
+4,Villa,,Diani,Kwale,1,0,1,0,0,0,0,2,15000.0
+4,Townhouse,,Karen,Nairobi,0,0,0,0,1,0,1,2,250000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Maisonette,,Kitengela,Kajiado,0,0,0,0,0,0,0,0,35000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,Runda Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+5,House,Runda,Westlands,Nairobi,1,0,0,0,0,0,0,1,400000.0
+6,House,Old kitisuru Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,1000000.0
+6,House,Near Lavington mall,Lavington,Nairobi,0,0,0,0,0,0,1,1,275000.0
+4,Townhouse,General Mathenge,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,Townhouse,Nyali Area,Nyali,Mombasa,1,0,0,0,0,1,0,2,250000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,370000.0
+4,Townhouse,Riverside Drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,190000.0
+1,House,,Muthaiga,Nairobi,0,0,1,0,0,0,0,1,150000.0
+4,Townhouse,Old Nyali,Nyali,Mombasa,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,1,0,0,0,1,270000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,0,2,250000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+3,House,1`,Westlands,Nairobi,0,0,0,0,0,0,0,0,122000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,1,1,296009.0
+3,Maisonette,Ring Road Westlands,Westlands,Nairobi,0,0,0,0,0,0,1,1,80000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,181200.0
+3,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,150000.0
+2,Cottage,Off James Gichuru Rd,Lavington,Nairobi,0,0,1,0,0,0,0,1,155000.0
+3,Bungalow,,Thika,Kiambu,0,0,0,0,0,0,1,1,43000.0
+3,Cottage,Karen Kikeni road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,105000.0
+4,Townhouse,Near Galleria,Karen,Nairobi,0,1,0,0,0,0,0,1,280000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,1,3,450000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,360000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,170000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,House,Karen kcb estate,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+4,House,,Kilimani,Nairobi,0,0,1,0,0,0,0,1,180000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,Karen miotoni,Karen,Nairobi,0,0,0,0,0,0,0,0,375000.0
+5,House,Kitisuru,Westlands,Nairobi,0,1,0,0,0,0,0,1,430000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,Fourways Junction Estate,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,108000.0
+4,House,Kcb Karen,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,390000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,1,0,0,1,250000.0
+4,Bungalow,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Aboretum Drive,Westlands,Nairobi,0,0,0,0,1,0,1,2,190000.0
+3,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,Three de lane,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+3,House,,Westlands,Nairobi,1,0,0,0,0,0,0,1,350000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,1,0,0,1,280000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,360000.0
+3,House,Spring Valley,Westlands,Nairobi,0,0,1,0,0,0,0,1,220000.0
+4,Townhouse,Flame Tree,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,1,0,1,350000.0
+7,House,Hillcrest,Karen,Nairobi,0,0,1,0,0,0,0,1,850000.0
+1,House,silanga road,Karen,Nairobi,0,0,1,0,0,0,0,1,90000.0
+2,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,Townhouse,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,23 02023 RF/0322p/0406p,Langata,Nairobi,0,0,1,0,0,0,0,1,160000.0
+4,Villa,,Westlands,Nairobi,0,0,0,0,0,0,0,0,590000.0
+4,Townhouse,Old Kitisuru Road,Westlands,Nairobi,0,0,0,1,0,1,0,2,400000.0
+2,House,Karen,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Kcb,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+4,House,Dagoretti road,Karen,Nairobi,0,0,0,0,0,0,0,0,160000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,Karen C,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,Townhouse,Dik-Dik gardens,Kileleshwa,Nairobi,0,1,0,0,0,0,1,2,250000.0
+3,Townhouse,Runda Mumwe,Westlands,Nairobi,0,0,0,0,0,0,0,0,327000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Karen,Nairobi,0,0,0,0,0,1,0,1,350000.0
+6,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,230000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,0,2,200000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+3,Townhouse,Gitanga road,Lavington,Nairobi,0,0,0,1,0,1,0,2,130000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Bungalow,,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+6,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,368000.0
+4,House,MUTEERO ROAD,Karen,Nairobi,0,0,1,0,0,0,0,1,350000.0
+4,House,Gigiri,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+1,House,Karen road,Karen,Nairobi,0,0,0,0,0,0,0,0,30000.0
+5,Villa,Loresho,Westlands,Nairobi,0,0,0,0,0,1,0,1,550000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,Villa,Runda,Westlands,Nairobi,0,0,0,0,1,0,0,1,320000.0
+3,Cottage,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,170000.0
+3,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+7,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Maisonette,Westlands,Brookside,Nairobi,0,1,0,0,0,0,0,1,165000.0
+4,Bungalow,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,House,Fair Acres,Karen,Nairobi,0,0,0,0,0,0,0,0,45000.0
+4,House,,Ruiru,Kiambu,0,0,0,0,0,0,0,0,80000.0
+5,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Lavington Green,Lavington,Nairobi,0,1,0,0,0,0,0,1,150000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,1,0,1,400000.0
+4,Townhouse,loresho,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+5,Townhouse,Riverside,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,Bungalow,spring valley,Westlands,Nairobi,0,0,1,0,0,0,0,1,340000.0
+4,House,Dagoretti road,Karen,Nairobi,0,0,0,0,0,0,0,0,160000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,Villa,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Townhouse,Brookside,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+5,Townhouse,Near the Hub,Miotoni,Nairobi,0,1,0,0,0,1,0,2,350000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,320000.0
+2,Cottage,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,Villa,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,Cottage,Nyari,Westlands,Nairobi,0,0,1,0,0,0,0,1,450000.0
+2,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,1,1,150000.0
+2,Cottage,Warai South,Karen,Nairobi,0,0,0,0,0,0,1,1,100000.0
+3,House,Westlands Area,Westlands,Nairobi,0,0,1,0,0,0,0,1,200000.0
+4,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,530000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+3,Bungalow,,Ridgeways,Nairobi,0,0,0,0,1,0,0,1,300000.0
+1,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+4,Townhouse,A 70,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Runda Drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,240000.0
+4,Villa,,Kiambu Road,Kiambu,0,0,1,0,0,0,0,1,160000.0
+2,Bungalow,,Karen,Nairobi,0,0,0,0,0,0,0,0,115000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Membley,Ruiru,Kiambu,0,0,0,0,0,0,0,0,150000.0
+3,Bungalow,,Kitengela,Kajiado,0,0,0,0,0,0,1,1,35000.0
+3,House,Lake View,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Eldama ravine road,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,,Dennis Pritt,Nairobi,0,0,0,0,0,0,1,1,500000.0
+4,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,1,0,1,180000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,House,Rironi,Limuru,Kiambu,0,0,0,0,0,0,0,0,60000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Townhouse,0308m/0314p,Westlands,Nairobi,0,0,1,0,0,1,0,2,400000.0
+8,House,Runda Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,500000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+5,Townhouse,Ushirka road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Villa,Ruiru,Eastern ByPass,Kiambu,0,1,0,0,0,0,0,1,85000.0
+2,Cottage,Off Miotoni Lane,Karen,Nairobi,0,0,0,0,0,0,1,1,100000.0
+1,Cottage,Fair acres road,Karen,Nairobi,0,0,0,0,0,0,1,1,30000.0
+4,Townhouse,Off School Lane,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,0413m,South B,Nairobi,0,0,0,0,0,0,0,0,95000.0
+7,Villa,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,490000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,170000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,230000.0
+5,House,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,490000.0
+4,Townhouse,Riverside,Westlands,Nairobi,0,0,0,0,0,0,0,0,190000.0
+4,House,Spring Valley,Westlands,Nairobi,0,0,1,0,0,0,0,1,350000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,215000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,190000.0
+4,Townhouse,Nyari,Westlands,Nairobi,0,0,0,0,0,0,1,1,400000.0
+3,Bungalow,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Westlands Area,Westlands,Nairobi,1,0,0,0,0,0,0,1,350000.0
+5,Townhouse,Loresho,Westlands,Nairobi,0,0,0,1,0,0,0,1,400000.0
+4,Bungalow,,Lavington,Nairobi,1,1,0,0,0,0,0,2,380000.0
+4,House,Runda Groove,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,185000.0
+5,House,Karen brooks,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,1,0,1,500000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,,Kilimani,Nairobi,0,1,0,0,0,0,0,1,190000.0
+5,House,Marist road,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Karen NDENGE road,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+5,Townhouse,convent,Lavington,Nairobi,1,1,0,0,0,0,0,2,325000.0
+2,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Thome,Roysambu,Nairobi,0,0,0,0,0,0,1,1,150000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,1,0,1,800000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,625500.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,Shanzu,Westlands,Nairobi,0,0,0,0,0,0,0,0,275000.0
+4,Villa,,Diani,Kwale,0,0,0,0,0,0,0,0,45000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,620000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,230000.0
+2,House,Twinga road,Karen Hardy,Nairobi,0,0,0,0,0,0,1,1,90000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+6,House,,Lavington,Nairobi,0,0,1,0,0,0,0,1,410000.0
+4,Townhouse,,Kiambu Road,Kiambu,1,0,0,0,0,0,0,1,180000.0
+6,House,Westlands,Kyuna,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Villa,,Shanzu,Mombasa,0,0,1,0,0,1,0,2,25000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,westlands,Westlands,Nairobi,0,0,0,0,0,1,0,1,270000.0
+4,House,Fourways Junction,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,156000.0
+4,House,Thome,Roysambu,Nairobi,0,0,0,0,0,0,1,1,180000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Villa,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Syokimau,Machakos,0,0,0,0,0,0,0,0,150000.0
+4,House,Peponi road,Westlands,Nairobi,0,0,0,0,0,0,0,0,265000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,Karen hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Townhouse,kilimani,Kilimani,Nairobi,0,1,0,1,0,0,1,3,170000.0
+4,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Garden Estate,Roysambu,Nairobi,1,0,1,0,0,0,0,2,175000.0
+4,Villa,,Diani,Kwale,1,0,0,0,0,0,0,1,45000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+6,House,Kizingo,Mombasa Island,Mombasa,0,0,0,0,0,0,0,0,250000.0
+4,Bungalow,Lakeview,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,165000.0
+5,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,85000.0
+5,House,runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,560000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,Brookside Drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Kitisuru road,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,House,Lower kabete road,Westlands,Nairobi,0,0,0,0,0,0,1,1,450000.0
+4,Townhouse,Moyne drive nyali,Nyali,Mombasa,0,0,0,0,0,0,0,0,230000.0
+3,House,,Kitengela,Kajiado,0,0,0,0,0,0,0,0,40000.0
+4,Villa,Eastern Bypass,Ruiru,Kiambu,0,0,0,1,0,0,1,2,135000.0
+4,House,Runda,Westlands,Nairobi,1,0,0,1,0,0,0,2,516500.0
+5,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,300000.0
+4,Townhouse,A 70,Kileleshwa,Nairobi,0,1,0,0,0,0,0,1,250000.0
+2,Bungalow,,Karen,Nairobi,0,0,0,0,0,0,1,1,40000.0
+4,House,,Kiambu Road,Kiambu,0,1,0,0,0,0,0,1,190000.0
+5,House,Karen plain,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+1,House,Rosslyn lone tree,Westlands,Nairobi,1,0,1,0,0,0,0,2,120000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,270000.0
+5,House,,Kiambu Road,Kiambu,1,0,0,0,0,1,0,2,200000.0
+4,Townhouse,Near Lavington Mall,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+3,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,165000.0
+3,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,110000.0
+2,Cottage,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,170000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,1,0,0,0,1,0,2,270000.0
+5,Townhouse,school lane,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+3,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,1,1,250000.0
+2,Bungalow,Runda mumwe,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Villa,Brookside,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,,Kiambu Road,Kiambu,0,1,0,0,0,0,0,1,250000.0
+7,Townhouse,Loitoktok rd,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Maisonette,,Lavington,Nairobi,0,0,0,0,0,1,0,1,130000.0
+4,House,Nyari,Westlands,Nairobi,0,1,0,0,0,0,0,1,340000.0
+4,Townhouse,Kiambu road,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,Karen,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,110000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+6,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,480000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Mimosa Road,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+4,House,Nyari,Westlands,Nairobi,1,0,0,0,0,0,0,1,445561.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,Hub mall,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Villa,Riara,Kilimani,Nairobi,0,0,1,0,0,1,0,2,275000.0
+4,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,House,,Kilimani,Nairobi,0,0,0,0,0,0,1,1,230000.0
+3,Cottage,O,Karen,Nairobi,0,0,0,0,0,0,0,0,135000.0
+4,House,MUTEERO ROAD,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,250000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Thika Road,Nairobi,0,0,0,0,0,0,0,0,200000.0
+6,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,360000.0
+2,House,Magadi road,Karen,Nairobi,0,0,0,0,0,0,0,0,55000.0
+4,House,Siaya,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,255000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Villa,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Ruiru,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,0,2,330000.0
+4,House,Fair acres,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Cottage,Creekside Marina,Mtwapa,Kilifi,0,0,1,0,0,0,0,1,28000.0
+3,House,Karen three de lane,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+4,Townhouse,Lower Kabete,Westlands,Nairobi,0,1,0,1,0,0,0,2,400000.0
+1,House,Runda Muhasibu,Westlands,Nairobi,0,0,1,0,0,0,0,1,100000.0
+4,House,Muteero estate,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,House,Pan African,Westlands,Nairobi,1,0,0,0,0,0,0,1,450000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,200000.0
+2,House,Westlands Area,Westlands,Nairobi,0,0,1,0,0,0,1,2,95000.0
+2,Cottage,Off Langata Road,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,400000.0
+3,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Lavington,Nairobi,0,0,1,0,0,0,0,1,190000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,215000.0
+4,House,Karen Plains Road,Karen,Nairobi,0,0,0,1,0,0,0,1,400000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,Kcb,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+5,Townhouse,kileleshwa,Kileleshwa,Nairobi,0,1,0,1,0,0,0,2,230000.0
+4,Maisonette,Riverside Drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,House,Riverside,Westlands,Nairobi,0,0,1,0,0,0,0,1,250000.0
+5,House,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+7,Townhouse,NEW KITSURU,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Karen plain,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+6,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,540000.0
+5,House,,Ridgeways,Nairobi,0,0,0,0,1,1,0,2,400000.0
+4,Villa,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,340000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,A 70,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,Murishu road,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+5,House,Hillcrest road,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Cottage,Runda Nairobi,Westlands,Nairobi,1,0,1,0,0,0,0,2,200000.0
+4,Bungalow,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+1,House,O,Karen Hardy,Nairobi,0,0,0,0,0,0,1,1,30000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,0,2,175000.0
+4,Townhouse,Westlands,Kyuna,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,1,0,3,250000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,454542.0
+4,House,,Karen,Nairobi,0,0,1,0,0,0,0,1,400000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,1,0,3,260000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,1,1,220000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+7,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,450000.0
+6,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Karen Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,1,2,165000.0
+4,Townhouse,23 03022 RT 0322p /0405p,Lavington,Nairobi,0,0,0,0,0,0,0,0,400000.0
+6,Maisonette,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,50000.0
+3,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,170000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,400000.0
+5,Townhouse,Spring Valley Road,Westlands,Nairobi,0,0,0,1,0,1,0,2,380000.0
+5,House,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Riverside,Westlands,Nairobi,0,1,0,0,0,0,0,1,400000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,1,0,0,1,270000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,House,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,,Redhill,Kiambu,0,0,0,0,0,0,0,0,150000.0
+5,Villa,Green Park,Athi River,Machakos,0,0,0,0,0,1,0,1,170000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,1,1,0,2,450000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,0,1,0,1,600000.0
+1,House,puma close,Westlands,Nairobi,0,0,1,0,0,0,0,1,65000.0
+2,Cottage,Hardy,Karen,Nairobi,0,0,0,0,0,0,1,1,85000.0
+5,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,1,2,250000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,House,Lavington green,Lavington,Nairobi,0,0,0,1,0,1,0,2,230000.0
+3,Villa,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,120000.0
+2,House,Hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,House,mutero road,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,House,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+2,House,Silanga road,Karen,Nairobi,0,0,0,0,0,0,1,1,45000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,1,1,280000.0
+4,Cottage,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,372630.0
+5,House,Ololua,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,1,0,0,1,0,1,0,3,300000.0
+4,Townhouse,Westlands Court,Westlands,Nairobi,0,0,0,0,0,0,0,0,120000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,House,Garden Estate,Roysambu,Nairobi,0,1,0,0,0,0,1,2,275000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Villa,Rosslyn,Westlands,Nairobi,0,0,0,0,1,0,0,1,400000.0
+4,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,1,0,1,800000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+4,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+2,House,Mae drive properties,Westlands,Nairobi,0,0,0,0,0,0,1,1,125000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,320000.0
+3,House,Karen Marist road,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,250000.0
+4,House,NGOINGWA,Thika,Kiambu,0,0,0,0,0,0,0,0,35000.0
+4,Maisonette,Eden Ville Phase 2,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,230000.0
+4,House,Karen,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,320000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,Bungalow,,Kitengela,Kajiado,0,0,0,0,0,0,1,1,25000.0
+5,House,Loresho,Westlands,Nairobi,1,0,0,0,0,1,0,2,600000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,1,0,0,0,1,250000.0
+4,Cottage,Gatundu road,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,House,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,360000.0
+4,Villa,Redhill,Limuru,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Villa,Fourways Junction,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,148000.0
+4,House,Karen muteero Road,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,House,runda Mumwe,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,590161.0
+5,House,New kitisuru Estate,Westlands,Nairobi,0,0,0,1,0,1,0,2,350000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,1,1,0,2,350000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Villa,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+1,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,60000.0
+6,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,170000.0
+5,Townhouse,A 104,Westlands,Nairobi,0,0,0,0,0,0,0,0,115000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,155000.0
+5,Townhouse,Nyari,Westlands,Nairobi,0,0,0,1,0,0,0,1,350000.0
+5,Townhouse,Lower kabete,Westlands,Nairobi,0,0,0,0,1,0,0,1,230000.0
+4,Townhouse,Rimpa,Ongata Rongai,Kajiado,0,0,0,1,0,0,0,1,70000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,1,1,120000.0
+3,Cottage,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Bungalow,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,370000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,590000.0
+4,Villa,Kitisuru,Westlands,Nairobi,1,0,0,0,1,0,0,2,500000.0
+3,Cottage,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,200000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+2,House,North,Bamburi,Mombasa,0,0,0,0,0,0,0,0,10000.0
+6,Townhouse,Parklands,Westlands,Nairobi,0,0,0,0,0,1,0,1,170000.0
+2,House,Langata south road,Karen,Nairobi,0,0,0,0,0,0,1,1,60000.0
+3,House,Langata road,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Villa,,Lavington,Nairobi,0,0,1,0,0,1,0,2,400000.0
+5,House,Rosslyn Park,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,Villa,Rosslyn,Westlands,Nairobi,0,0,0,0,1,0,0,1,410000.0
+5,Townhouse,,Lavington,Nairobi,1,0,0,0,1,0,0,2,350000.0
+4,Maisonette,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,150000.0
+7,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,430000.0
+3,Bungalow,Convent drive,Lavington,Nairobi,0,1,0,0,0,0,1,2,260000.0
+3,Cottage,Karen road,Karen,Nairobi,0,0,1,0,0,0,0,1,200000.0
+5,House,Off Peponi Road,Westlands,Nairobi,0,0,1,1,0,0,1,3,350000.0
+5,Townhouse,Westlands,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,230000.0
+3,House,Marist road,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,Bungalow,,Kenyatta Road,Kiambu,0,1,0,0,0,0,0,1,60000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,House,,Syokimau,Machakos,0,1,0,0,0,0,0,1,75000.0
+4,House,Runda Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,500000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,House,Riverside,Westlands,Nairobi,0,0,0,0,0,0,0,0,220000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,280000.0
+2,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,House,Grevillea Grove,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Maisonette,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+5,House,,Syokimau,Machakos,0,0,0,0,1,0,0,1,65000.0
+6,Cottage,Karen,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,Townhouse,Redhill/Limuru Road,Redhill,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,290000.0
+3,Townhouse,,Kiambu Road,Kiambu,0,0,1,0,0,0,0,1,210000.0
+5,House,Karen muteero estate,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,House,Thome,Roysambu,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,1,0,0,0,0,1,400000.0
+2,House,Langata south road,Karen,Nairobi,0,0,0,0,0,0,1,1,55000.0
+4,Maisonette,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,240000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,Lavington Green,Lavington,Nairobi,0,1,0,1,0,0,0,2,310000.0
+4,House,mutero road,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,Villa,Riverside,Westlands,Nairobi,1,0,0,0,0,0,0,1,200000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,1,0,3,250000.0
+3,Maisonette,arwings khodek road,Kilimani,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,430000.0
+4,Villa,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,380000.0
+1,House,Nyari,Westlands,Nairobi,0,0,1,0,0,0,0,1,100000.0
+5,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,700000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,1,0,1,300000.0
+2,Cottage,,Ridgeways,Nairobi,0,0,1,0,0,0,1,2,100000.0
+5,Townhouse,Off Raphta Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,110000.0
+5,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,120000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+2,Cottage,Hardy,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,90000.0
+5,House,Runda Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,450000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+4,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Limuru Rd.,Limuru,Kiambu,0,1,0,0,0,0,0,1,150000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,1,0,1,0,2,350000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,220000.0
+4,Townhouse,,Karen,Nairobi,0,0,0,0,0,1,0,1,300000.0
+2,House,Fair acres,Karen,Nairobi,0,0,0,0,0,0,1,1,45000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Evergreen,Westlands,Nairobi,0,0,0,0,0,0,0,0,650000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+2,Cottage,Mukoma road,Karen Hardy,Nairobi,0,0,1,0,0,0,0,1,160000.0
+6,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,1,0,0,0,0,0,1,265000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,1,0,1,170000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,Townhouse,,Thika Road,Nairobi,0,0,0,0,0,0,0,0,175000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,170000.0
+2,House,Silanga road,Karen,Nairobi,0,0,0,0,0,0,1,1,50000.0
+5,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,430000.0
+4,House,lower kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Karen fair acres,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+5,House,Nyali Area,Nyali,Mombasa,0,0,0,1,0,0,0,1,170000.0
+4,House,,Ruiru,Kiambu,0,1,0,0,0,0,0,1,105000.0
+2,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,1,1,65000.0
+6,House,,Thika,Kiambu,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,Loresho,Westlands,Nairobi,0,0,0,1,0,0,0,1,350000.0
+4,Townhouse,Mae Ridge,Westlands,Nairobi,0,0,0,0,0,1,0,1,450000.0
+4,Townhouse,Flame Tree,Westlands,Nairobi,0,0,0,0,0,1,0,1,320000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Townhouse,Garden Road,Westlands,Nairobi,0,0,0,0,0,0,1,1,380000.0
+4,Villa,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+2,Cottage,mukoma road,Karen,Nairobi,0,0,1,0,0,0,0,1,160000.0
+4,Cottage,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,,Kilimani,Nairobi,0,1,0,0,0,0,0,1,260000.0
+5,House,Dagoretti road,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Villa,Ridgeways Lane,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,295000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Westlands,Nairobi,0,0,1,0,0,1,0,2,250000.0
+4,House,Karen area,Karen,Nairobi,0,0,0,0,0,0,0,0,500000.0
+5,Townhouse,Brookside,Westlands,Nairobi,0,1,0,0,0,0,0,1,270000.0
+2,Cottage,Karen hardy,Karen Hardy,Nairobi,0,0,1,0,0,0,0,1,130000.0
+2,House,Fair Acres Road,Karen,Nairobi,0,0,0,0,0,0,0,0,50000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,windy ridge,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+2,Cottage,Rosslyn,Westlands,Nairobi,0,0,1,0,0,0,0,1,250000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,Lake View,Westlands,Nairobi,0,0,0,0,0,0,0,0,570000.0
+2,Cottage,,Ridgeways,Nairobi,0,0,1,0,0,0,0,1,100000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+7,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Villa,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,200000.0
+5,Villa,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,1,0,0,0,1,150000.0
+4,Townhouse,,Githunguri,Kiambu,0,0,0,0,0,1,0,1,105000.0
+5,House,karen road,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+1,House,,Lavington,Nairobi,0,0,1,0,0,0,1,2,75000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,1,0,0,0,0,1,280000.0
+4,Townhouse,Karura,Westlands,Nairobi,0,1,0,0,0,0,0,1,370000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,200000.0
+3,Townhouse,Gigiri,Westlands,Nairobi,0,0,1,0,0,0,0,1,450000.0
+6,House,Dagoretti road,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+4,House,Along Ruiru Githunguri Road,Ruiru,Kiambu,0,0,0,0,0,0,0,0,105000.0
+5,Townhouse,A 70,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+3,House,Royale road,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+3,House,,Ridgeways,Nairobi,0,0,0,1,0,0,0,1,450000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+2,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,0227m/0308p,Westlands,Nairobi,0,0,0,0,0,0,0,0,275000.0
+4,House,,Kiambu Town,Kiambu,0,0,0,0,0,0,1,1,140000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,330000.0
+5,House,Karen ushirika road,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+1,House,Riruta,Waithaka,Nairobi,0,0,0,0,0,0,0,0,15000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,654000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,800000.0
+4,Townhouse,,Lavington,Nairobi,0,0,1,0,0,0,0,1,320000.0
+5,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,270000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,0,1,0,1,650000.0
+5,Townhouse,Parklands,Westlands,Nairobi,0,0,0,0,0,0,0,0,165000.0
+4,House,Varsityville,Ruiru,Kiambu,0,0,0,1,0,0,0,1,85000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,Villa,KAREN,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,170000.0
+4,Townhouse,,Lavington,Nairobi,0,0,1,0,0,0,0,1,400000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,Townhouse,Shanzu Road,Westlands,Nairobi,0,0,0,1,0,1,0,2,250000.0
+5,Villa,,Karen,Nairobi,0,0,0,0,1,0,0,1,300000.0
+3,Villa,Nyali,Nyali,Mombasa,0,0,0,1,0,0,0,1,150000.0
+2,Cottage,,Karen,Nairobi,0,0,0,0,0,0,1,1,40000.0
+3,Cottage,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,1,0,1,0,0,0,2,250000.0
+4,Townhouse,Off Lower Kabete Road.,Westlands,Nairobi,0,1,0,0,0,0,0,1,250000.0
+3,Cottage,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,150000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,300000.0
+5,Townhouse,Riara,Lavington,Nairobi,0,0,1,0,0,0,0,1,275000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,110000.0
+5,Villa,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,425000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,1,0,1,2,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,350000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,1,0,1,270000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Riverside,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,Cottage,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+7,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Mumwe Gardens,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+3,Townhouse,Nyali,Nyali,Mombasa,0,0,1,0,0,1,0,2,150000.0
+2,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,250000.0
+3,House,Karen area,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,House,Mirema drive,Roysambu,Nairobi,0,0,0,0,0,0,0,0,130000.0
+5,Townhouse,Lavington Nairobi,Lavington,Nairobi,0,0,0,0,0,0,1,1,400000.0
+4,House,Marula road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Miotoni,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,340000.0
+2,Cottage,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,180000.0
+4,House,Mwananchi Rd,Syokimau,Machakos,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,160000.0
+5,Villa,Nyali Area,Nyali,Mombasa,0,0,0,0,0,1,0,1,30000.0
+3,Villa,Eldama Ravin Road,Westlands,Nairobi,0,0,0,0,0,0,1,1,250000.0
+4,House,,Kiambu Town,Kiambu,0,0,0,0,0,0,0,0,180000.0
+3,Maisonette,,Kileleshwa,Nairobi,0,1,0,0,0,0,0,1,135000.0
+5,House,Nyari central Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,330000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+2,House,Nyari,Westlands,Nairobi,0,0,1,0,0,0,1,2,140000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,120000.0
+5,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,380000.0
+6,House,KITISURU,Westlands,Nairobi,0,0,0,1,0,0,0,1,450000.0
+3,Cottage,,Ngong,Kajiado,0,0,0,0,0,0,1,1,80000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,PEPONI CLOSE,Westlands,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Townhouse,Garden City Residency,Thika Road,Nairobi,0,0,0,0,0,0,0,0,160000.0
+4,House,Evergreen,Westlands,Nairobi,0,0,0,0,0,0,0,0,240000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,126000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+6,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,375000.0
+4,Townhouse,Kitisuru Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,420000.0
+6,House,Kileleshwa,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,Villa,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Kitisuru,Westlands,Nairobi,1,0,0,0,0,1,0,2,1100000.0
+3,Townhouse,karen,Karen,Nairobi,0,0,1,0,0,0,0,1,280000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+1,Cottage,,Karen,Nairobi,0,0,0,0,0,0,1,1,40000.0
+4,Villa,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,280000.0
+4,Townhouse,Kiambu road,Kiambu Road,Kiambu,0,0,1,0,0,0,0,1,350000.0
+5,Townhouse,Off peponi road,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,285000.0
+3,Townhouse,KAHAWA,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,100000.0
+1,House,Karen area,Karen,Nairobi,0,0,0,0,0,0,0,0,70000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,250000.0
+3,Townhouse,Brookside,Westlands,Nairobi,0,0,0,0,0,1,0,1,280000.0
+5,House,Runda,Westlands,Nairobi,0,1,0,0,1,0,0,2,220000.0
+4,Townhouse,Wood Vale road,Westlands,Nairobi,0,0,0,0,0,0,0,0,375000.0
+3,Townhouse,Off Dennis Pritt Road,Kilimani,Nairobi,0,0,1,0,0,0,1,2,300000.0
+5,House,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,189000.0
+2,House,Karen hardy,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,100000.0
+5,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Maisonette,,Kileleshwa,Nairobi,0,0,0,0,0,1,0,1,120000.0
+4,Townhouse,Gigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,530000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,1,0,1,0,2,400000.0
+6,House,Ushirka road,Karen,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,1,0,0,0,1,300000.0
+10,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+5,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Maisonette,Mukima Drive,Roysambu,Nairobi,0,0,0,1,0,0,0,1,150000.0
+5,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,700000.0
+5,Villa,Nyari,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+4,House,,South C,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Villa,Convent Drive,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,House,nyali,Nyali,Mombasa,0,0,0,0,1,1,0,2,280000.0
+3,Villa,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,250000.0
+4,House,Karen ushirika road,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+5,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,1,1,700000.0
+4,Bungalow,,Muthaiga,Nairobi,0,0,0,0,0,1,0,1,350000.0
+4,Maisonette,,Kilimani,Nairobi,0,1,0,0,0,0,0,1,120000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,1,0,0,0,0,0,1,260000.0
+5,House,Karen plain,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,Gigir road,Westlands,Nairobi,0,0,0,0,1,1,0,2,480000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Townhouse,Off Langata rd,Karen,Nairobi,0,0,0,0,0,0,0,0,430000.0
+2,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,120000.0
+4,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,1,0,0,0,1,430000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,1,1,270000.0
+6,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,House,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+1,House,,Lavington,Nairobi,0,0,1,0,0,0,0,1,55000.0
+5,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+4,House,Mukoma road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,299000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,430000.0
+3,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Spring Drive,Roysambu,Nairobi,0,0,1,0,0,0,0,1,180000.0
+3,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,House,Karen hardy,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,,Kilimani,Nairobi,0,0,0,0,0,0,1,1,260000.0
+6,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,240000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,510000.0
+5,House,Ushirika road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,Rosslyn Redhill rd,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,490000.0
+3,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,1,0,0,1,100000.0
+4,Townhouse,Muthaiga Road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Karen marist road,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+1,House,Runda estate,Westlands,Nairobi,0,0,0,0,0,0,0,0,40000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+3,Villa,fourways,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,118000.0
+5,House,Along the Northern Bypass After Windsor Roundabout,Roysambu,Nairobi,0,0,0,0,0,0,0,0,180000.0
+8,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Karen ololua estate,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Villa,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,430000.0
+3,House,Nature,Kitengela,Kajiado,0,0,0,0,0,0,0,0,50000.0
+5,Townhouse,Karura,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Ruiru,Kiambu,0,0,0,0,0,0,0,0,100000.0
+3,House,Westlands Area,Westlands,Nairobi,0,0,0,0,0,1,1,2,250000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,370000.0
+5,House,Redhill Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,O,Karen,Nairobi,0,0,1,0,0,0,0,1,140000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,300000.0
+5,House,,Karen Hardy,Nairobi,0,0,0,0,0,0,1,1,250000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,1,0,1,300000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+4,House,Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,200000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,393000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+2,Cottage,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+2,Cottage,Langata south road,Karen,Nairobi,0,0,0,0,0,0,1,1,55000.0
+1,House,Componi road,Karen,Nairobi,0,0,1,0,0,0,0,1,100000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,1,1,403900.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,200000.0
+5,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,250000.0
+5,Villa,,Lavington,Nairobi,0,1,0,0,0,0,0,1,400000.0
+5,Villa,,Westlands,Nairobi,0,0,0,0,0,0,0,0,440000.0
+2,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,50000.0
+5,Townhouse,,Kileleshwa,Nairobi,0,1,0,0,0,1,0,2,180000.0
+3,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,330000.0
+3,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,440000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,155000.0
+6,Villa,,Kileleshwa,Nairobi,0,0,1,0,0,1,0,2,400000.0
+2,Cottage,Nyari,Westlands,Nairobi,0,0,1,0,0,0,0,1,200000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,Nairobi,Westlands,Nairobi,0,0,0,0,0,0,0,0,511000.0
+3,House,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,1,0,0,1,110000.0
+1,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+1,House,Runda Muhasibu,Westlands,Nairobi,0,0,1,0,0,0,0,1,65000.0
+5,Villa,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,150000.0
+5,House,,Kiambu Road,Kiambu,0,0,0,1,0,1,0,2,180000.0
+3,Villa,,Mtwapa,Kilifi,0,0,0,0,0,1,0,1,15000.0
+10,House,Mugumo Road,Lavington,Nairobi,0,0,0,0,0,0,0,0,1000000.0
+4,Townhouse,,Ridgeways,Nairobi,1,0,0,0,0,0,0,1,300000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,1,1,250000.0
+4,House,School lane,Westlands,Nairobi,0,0,0,0,0,0,0,0,275000.0
+4,Townhouse,0309m/0326p,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,mutero road,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+3,Bungalow,,Nakuru,Nakuru,0,1,0,0,0,0,0,1,30000.0
+4,House,Mutundu road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,800000.0
+4,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,155000.0
+4,House,Nyali,Nyali,Mombasa,1,0,1,0,0,0,0,2,220000.0
+3,Maisonette,,Kiambu Town,Kiambu,0,0,0,0,0,0,0,0,40000.0
+4,House,Runda,Westlands,Nairobi,1,0,0,0,0,0,0,1,400000.0
+2,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+5,Villa,,Lavington,Nairobi,0,1,0,1,0,0,0,2,350000.0
+4,House,Runda groove,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Karen ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,1,0,3,260000.0
+2,Bungalow,,Karen,Nairobi,0,0,0,0,0,0,0,0,42000.0
+4,House,Peponi Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Cottage,Mukoma road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,House,WINDY RIDGE,Karen,Nairobi,0,1,1,0,0,0,0,2,150000.0
+3,House,,Redhill,Kiambu,0,0,0,0,0,0,0,0,55000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,1,0,0,1,200000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,250000.0
+1,Cottage,karen,Karen,Nairobi,0,0,1,0,0,0,1,2,60000.0
+5,House,Peponi Rd,Westlands,Nairobi,0,0,0,0,0,0,0,0,480000.0
+5,House,Kabaserian,Lavington,Nairobi,0,0,0,0,0,0,0,0,345000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,350000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,430000.0
+1,House,Lone tree Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,120000.0
+5,Maisonette,,Lavington,Nairobi,0,0,0,0,0,0,0,0,190000.0
+1,House,Tigoni,Limuru,Kiambu,0,0,1,0,0,0,0,1,110000.0
+5,Townhouse,Gated community Near Lavington Mall,Lavington,Nairobi,0,0,0,0,1,0,0,1,350000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,House,Othaya Road,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,1,0,0,0,1,0,0,2,260000.0
+5,Townhouse,Parklands,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+1,Cottage,Kitisuru,Westlands,Nairobi,0,0,1,0,0,0,0,1,85000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Pan African,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,360000.0
+4,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,1,3,150000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,390000.0
+4,House,Karen mutero road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+1,House,Runda,Westlands,Nairobi,0,0,0,0,1,0,0,1,120000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,Convent drive,Lavington,Nairobi,0,1,0,0,0,0,0,1,300000.0
+4,Villa,Lavington Green,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+3,Bungalow,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Townhouse,Kerarapon,Karen,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,House,Runda mumwe,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,033m/0307p,Brookside,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,Townhouse,miotoni,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+2,House,Kibo Lane,Karen,Nairobi,0,0,1,0,0,0,1,2,276320.0
+5,Villa,Diani,Ukunda,Kwale,0,0,0,0,0,1,0,1,82000.0
+4,House,,Kilimani,Nairobi,0,0,0,0,0,0,1,1,100000.0
+4,House,lavington,Lavington,Nairobi,0,0,0,0,0,1,0,1,300000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,1,0,0,0,0,0,1,170000.0
+4,House,Karen miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,290000.0
+3,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,1,0,0,1,130000.0
+5,House,Lower Kabete,Westlands,Nairobi,1,0,0,0,0,0,0,1,350000.0
+4,House,Nyari central,Westlands,Nairobi,0,1,0,0,0,0,0,1,280000.0
+5,Townhouse,Abaserian,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Townhouse,Peponi gardens,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+1,Cottage,,Muthaiga,Nairobi,0,0,1,0,0,0,0,1,170000.0
+4,House,,Thika Road,Nairobi,1,0,0,0,0,0,0,1,250000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,0308m/0326p,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,290000.0
+5,House,Owashika Villas,Lavington,Nairobi,0,0,0,0,0,1,1,2,350000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,600000.0
+4,House,Mandela,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,House,Rosslyn height,Westlands,Nairobi,0,1,0,1,0,0,0,2,350000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,120000.0
+4,Maisonette,A 70,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,290000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,1,1,0,2,400000.0
+4,Maisonette,,Kiambu Road,Kiambu,0,0,1,0,0,0,0,1,250000.0
+4,Bungalow,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,Fourways Junction,Kiambu Road,Kiambu,1,0,0,0,0,0,0,1,157000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,120000.0
+4,House,Komrades Villas,Ruiru,Kiambu,0,1,0,0,0,0,0,1,105000.0
+4,Townhouse,Off James Gishuru,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+10,Townhouse,,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,1,0,0,0,0,0,1,250000.0
+4,Villa,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,160000.0
+5,Villa,,Lavington,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+4,Villa,Brookside Drive,Westlands,Nairobi,0,1,0,0,0,0,0,1,160000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,1,0,0,0,0,0,1,250000.0
+1,Cottage,Kikenni Lane,Karen,Nairobi,1,0,0,0,0,0,0,1,80000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Bungalow,Kyna Road loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,1,0,1,500000.0
+5,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,350000.0
+3,House,Rosslyn Lone tree,Westlands,Nairobi,0,0,1,0,0,0,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,180000.0
+3,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,105000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+4,Bungalow,Kamura,Ongata Rongai,Kajiado,0,1,0,0,0,0,0,1,50000.0
+1,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,35000.0
+7,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,500000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,650000.0
+4,House,Baraka close,Ngong Road,Nairobi,0,0,0,0,0,0,0,0,50000.0
+5,Townhouse,Gigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,467000.0
+5,House,Ushirka road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,1,0,0,0,0,1,2,250000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+3,Maisonette,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,135000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+3,Maisonette,Valley arcade,Lavington,Nairobi,0,0,0,0,0,0,0,0,135000.0
+3,House,Thome,Roysambu,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Karen ushirika road,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,,Kikambala,Kilifi,0,0,1,0,0,0,0,1,40000.0
+4,Townhouse,Old Muthaiga,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,350000.0
+8,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+2,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,195071.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+2,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,50000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,0,0,1,0,0,0,1,250000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,410000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,House,Ridgeways off Kiambu road,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,430000.0
+3,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Maisonette,,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,House,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,,Westlands,Nairobi,0,1,0,1,0,0,0,2,250000.0
+1,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,35000.0
+5,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,House,Off Raphta Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Villa,,Shanzu,Mombasa,0,0,1,0,0,1,0,2,30000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,,Shanzu,Mombasa,0,0,1,0,0,1,0,2,30000.0
+3,Bungalow,,Lavington,Nairobi,0,0,0,0,0,0,0,0,400000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Maisonette,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,Villa,Matundu Villas,Westlands,Nairobi,0,0,0,0,0,0,0,0,143000.0
+6,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,Townhouse,A 70,Lavington,Nairobi,0,1,0,1,0,0,0,2,300000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,0,2,200000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,450000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+7,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+3,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,Karen bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,1,0,0,1,380000.0
+6,Townhouse,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Villa,,Karen,Nairobi,0,0,0,1,0,1,0,2,350000.0
+4,Villa,evergreen,Westlands,Nairobi,0,0,0,0,1,0,0,1,350000.0
+4,House,Karen Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+2,House,Karen hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,House,Mukoma road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+7,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,House,Miotoni,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,1,0,0,0,2,235000.0
+4,Townhouse,Off muthaiga road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,420000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,160000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,170000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,520000.0
+4,Townhouse,Rosslyn heights Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,350000.0
+3,Cottage,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,170000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,260000.0
+3,House,,Muthaiga,Nairobi,0,1,0,0,0,0,0,1,350000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,760800.0
+4,Townhouse,near Runda Paradise,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,250000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,1,1,2,350000.0
+4,House,mutero road,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,1,0,0,1,2,290000.0
+4,Townhouse,Kiambu Rd,Kiambu Road,Kiambu,0,1,0,0,0,0,0,1,220000.0
+5,Villa,Maziwa,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+3,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,170000.0
+4,House,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,450000.0
+4,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+5,House,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,300000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,290000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,160000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Rosslyn lone tree,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Muthaiga road,Muthaiga,Nairobi,0,1,0,0,0,1,0,2,380000.0
+4,Townhouse,Lavington Nairobi,Lavington,Nairobi,0,0,0,0,0,0,1,1,350000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,130000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,270000.0
+4,Townhouse,,Redhill,Kiambu,0,0,0,1,0,0,0,1,375000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,1,1,170000.0
+3,Townhouse,Menelik Road,Ngong Road,Nairobi,0,0,0,0,0,0,1,1,120000.0
+4,Townhouse,Nyali Area,Nyali,Mombasa,0,0,0,0,0,1,0,1,180000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+6,Townhouse,,Kileleshwa,Nairobi,0,0,0,1,0,0,0,1,360000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,1,0,0,0,1,260000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,1,1,200000.0
+6,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,300000.0
+5,Villa,,Lavington,Nairobi,0,1,0,0,0,0,0,1,190000.0
+5,Townhouse,Limuru Road,Westlands,Nairobi,0,0,0,0,0,1,0,1,550000.0
+7,House,Nyali,Nyali,Mombasa,0,0,0,0,0,0,0,0,250000.0
+5,House,Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Villa,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Villa,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+5,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+6,Villa,,Diani,Kwale,0,0,1,0,0,0,0,1,50000.0
+2,House,Off langatta,Karen,Nairobi,0,0,0,0,0,0,0,0,60000.0
+5,Villa,Runda Grove,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,1,0,0,1,330000.0
+4,Townhouse,A 70,Kilimani,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,Villa,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,510000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,1,0,1,400000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,Townhouse,Kiambu road,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,195000.0
+4,Townhouse,Tilisi Estate,Limuru,Kiambu,0,0,0,0,0,0,1,1,165000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,65000.0
+5,Townhouse,Lower Kabete Road,Westlands,Nairobi,0,0,0,1,0,1,0,2,570000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+7,Villa,,Diani,Kwale,0,0,0,0,0,0,0,0,45000.0
+4,Villa,Spring Valley,Westlands,Nairobi,0,0,0,0,1,0,0,1,300000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,469011.0
+4,House,Karen kcb estate,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+6,House,Karen Magadi road,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,REF:22 12002 RT/0405p,Brookside,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,340000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,700000.0
+3,Villa,Fourways Junction Estate,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,108000.0
+5,House,,Ruiru,Kiambu,0,1,0,0,0,0,0,1,100000.0
+5,Townhouse,Catholic University,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,280000.0
+6,Townhouse,kileleshwa,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,House,Muthaiga Road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,NYARI,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,1,0,0,1,220000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,650000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,0,2,165000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+4,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,1,1,130000.0
+4,Townhouse,,Westlands,Nairobi,0,0,1,0,0,0,0,1,325000.0
+2,Cottage,Hub,Karen,Nairobi,0,0,0,0,0,0,0,0,60000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,1,1,400000.0
+5,House,Karen plain,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,480000.0
+3,Villa,Nyali Area,Nyali,Mombasa,0,0,0,0,0,1,0,1,22000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,400000.0
+3,Cottage,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,155000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,Townhouse,,Kilimani,Nairobi,0,0,0,1,0,0,0,1,160000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+3,Maisonette,Gikambura,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,50000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,1,0,1,400000.0
+4,House,Near Bomas,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+1,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,30000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+6,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,800000.0
+1,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,35000.0
+4,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+3,House,,Ngong Road,Nairobi,0,0,0,0,0,0,0,0,95000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Villa,,Lavington,Nairobi,0,0,0,0,0,1,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+6,House,Ndege rd,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+2,House,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+2,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,496000.0
+5,Villa,,Lavington,Nairobi,0,1,0,0,0,0,0,1,230000.0
+3,House,Naromoru,Nanyuki,Laikipia,0,0,1,0,0,0,0,1,190000.0
+1,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,100000.0
+3,House,,Ngong,Kajiado,0,1,0,0,0,0,0,1,40000.0
+4,House,Near Galleria,Karen,Nairobi,0,0,0,0,0,1,0,1,280000.0
+5,House,Muthaiga North,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,Townhouse,Shanzu Road,Westlands,Nairobi,0,0,0,1,0,0,0,1,250000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Fourways Junction Estate,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,148000.0
+6,House,Ushirika road,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Maisonette,Mirema Drive,Roysambu,Nairobi,0,0,0,0,0,0,0,0,70000.0
+4,Townhouse,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,500000.0
+3,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Maisonette,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,230000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,534000.0
+4,House,A 70,Westlands,Nairobi,0,1,0,1,0,0,0,2,200000.0
+3,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,180000.0
+3,Cottage,,Karen,Nairobi,0,0,0,0,0,0,0,0,105000.0
+5,Villa,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Kcb estate,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Brookside drive westland,Westlands,Nairobi,0,0,0,0,0,0,1,1,230000.0
+4,Bungalow,,Ridgeways,Nairobi,0,0,0,0,0,0,1,1,280000.0
+2,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,70000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,Nyari,Westlands,Nairobi,0,0,0,0,1,0,1,2,320000.0
+5,House,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,580000.0
+4,House,Nyali Area,Nyali,Mombasa,0,0,1,0,0,0,0,1,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Tigoni,Limuru,Kiambu,0,0,0,0,0,0,0,0,100000.0
+3,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,327000.0
+5,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,240000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,1,0,2,135000.0
+5,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,1,1,500000.0
+3,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,1,1,120000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,170000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,1,1,280000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+3,House,Fourways Junction,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,108000.0
+5,House,Hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+5,Townhouse,Riverside drive Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,180000.0
+4,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,300000.0
+3,Cottage,Miotoni,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+3,House,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,1,1,150000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,320000.0
+5,House,Karen hub,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+3,House,Mutundu Road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,666936.0
+4,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,1,1,220000.0
+6,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,410000.0
+3,House,Mua park road,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,180000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+2,Cottage,Off James Gichuru Rd,Lavington,Nairobi,0,0,1,0,0,0,0,1,175000.0
+4,Bungalow,convent,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+7,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+5,Villa,Spring Valley,Westlands,Nairobi,0,0,0,1,0,0,0,1,500000.0
+5,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+2,Cottage,,Muthaiga,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,House,Bomas of kenya,Karen,Nairobi,0,1,0,0,0,0,0,1,250000.0
+4,Townhouse,Muthaiga road,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Townhouse,Lower kabete rd Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,300000.0
+1,House,Along Langata Road,Karen,Nairobi,0,0,0,0,0,0,0,0,25000.0
+6,House,RUAKA ROAD,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+5,House,Karen silanga road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,155000.0
+3,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,108000.0
+3,House,Runda,Westlands,Nairobi,0,0,0,1,0,0,0,1,275000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+6,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,400000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,105000.0
+2,Cottage,Silanga road,Karen,Nairobi,0,0,1,0,0,0,0,1,80000.0
+3,Townhouse,Kiambu road,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,370000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Villa,Runda,Westlands,Nairobi,0,1,0,0,0,1,0,2,508000.0
+4,Villa,Runda,Westlands,Nairobi,0,1,0,0,0,0,0,1,450000.0
+4,House,Lenana Road,Kilimani,Nairobi,0,1,0,0,0,0,0,1,250000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+4,House,Lake View,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,Brookside,Westlands,Nairobi,0,0,1,0,0,0,0,1,400000.0
+4,Townhouse,Lolesho,Westlands,Nairobi,0,0,0,1,1,0,0,2,270000.0
+4,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Villa,Muthangari,Lavington,Nairobi,0,0,0,1,0,0,0,1,345000.0
+4,Townhouse,,Kileleshwa,Nairobi,0,1,0,0,0,0,0,1,320000.0
+4,Villa,,Lavington,Nairobi,0,1,0,0,0,0,0,1,600000.0
+5,Villa,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+5,Townhouse,Lavington Nairobi,Lavington,Nairobi,0,0,0,0,0,0,1,1,350000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,1,0,1,500000.0
+2,Cottage,,Karen,Nairobi,0,0,1,0,0,0,0,1,130000.0
+4,Bungalow,Hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,House,,Karen,Nairobi,0,0,1,0,0,1,0,2,450000.0
+2,House,Karen kephis,Karen,Nairobi,0,0,0,0,0,0,0,0,35000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,1200000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,1,1,220000.0
+4,House,Dagoretti Road,Karen,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Loresho Gardens,Westlands,Nairobi,0,0,0,0,0,1,1,2,550000.0
+5,House,0.44,Westlands,Nairobi,0,0,0,0,0,1,0,1,1200000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,1,0,0,0,1,0,2,400000.0
+5,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,Runda,Westlands,Nairobi,0,1,0,0,0,1,0,2,370000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,800000.0
+3,Townhouse,,Kilimani,Nairobi,0,1,0,0,0,0,0,1,90000.0
+3,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,180000.0
+6,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,0320m/0326p,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,House,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,345000.0
+1,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,45000.0
+4,House,,Ngong Road,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,House,Peponi Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,500000.0
+6,House,runda drive,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,1,0,0,0,0,0,1,275000.0
+2,Cottage,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,857005.0
+3,Maisonette,Laxmi Estate,Lavington,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,House,Mimosa Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,KAGUMBA CLOSE,Karen,Nairobi,0,0,0,0,0,0,0,0,170000.0
+6,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+2,Cottage,Nyari,Westlands,Nairobi,0,0,1,0,0,0,1,2,140000.0
+5,Villa,Jacaranda,Lavington,Nairobi,0,0,0,0,0,1,0,1,310000.0
+5,Townhouse,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,390000.0
+7,Cottage,Nzohe Road,Karen,Nairobi,0,0,0,0,0,0,1,1,290000.0
+4,Townhouse,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,280000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,620000.0
+3,Townhouse,Westlands,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,House,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Off Kyuna Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+3,House,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,1,1,75000.0
+5,House,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Townhouse,,Ongata Rongai,Kajiado,0,0,0,0,0,0,0,0,66000.0
+4,Villa,,Lavington,Nairobi,0,0,0,1,0,0,0,1,450000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,500000.0
+6,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,420000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,155000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+5,House,,Karen,Nairobi,0,0,1,0,0,0,0,1,450000.0
+4,Maisonette,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,,Redhill,Kiambu,0,0,0,0,0,0,0,0,150000.0
+2,Cottage,Mukoma,Karen,Nairobi,0,0,1,0,0,0,0,1,120000.0
+5,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+2,House,Langata road,Karen,Nairobi,0,0,0,0,0,0,0,0,78000.0
+5,House,Karen hardy,Karen,Nairobi,0,0,0,0,0,0,0,0,500000.0
+1,Cottage,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+1,Cottage,,Karen,Nairobi,0,0,1,0,0,0,0,1,120000.0
+3,Bungalow,nyali,Nyali,Mombasa,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+2,Villa,,Diani,Kwale,0,0,1,0,0,1,0,2,15000.0
+1,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,150000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,340000.0
+2,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,100000.0
+3,Bungalow,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Maisonette,,Lavington,Nairobi,0,0,0,0,0,1,0,1,150000.0
+4,Villa,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,180000.0
+7,Villa,Karen plain,Karen,Nairobi,0,0,1,0,0,0,0,1,850000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+3,Townhouse,ridgeways,Ridgeways,Nairobi,0,0,0,0,0,0,1,1,160000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,031m,Langata,Nairobi,0,0,0,0,1,0,0,1,160000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,1,0,1,550000.0
+4,House,0.6,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,285000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,1,0,0,1,270000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,1,0,1,290000.0
+5,Townhouse,Peponi Road,Westlands,Nairobi,0,0,1,0,0,0,0,1,300000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,Bungalow,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,240000.0
+4,House,,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,350000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,House,Loresho,Westlands,Nairobi,0,0,0,0,0,0,1,1,580000.0
+4,Townhouse,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Maisonette,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,106000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Villa,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,Maisonette,,Lavington,Nairobi,0,0,0,0,0,1,0,1,160000.0
+3,Bungalow,,Kitengela,Kajiado,0,0,0,0,0,0,0,0,40000.0
+2,Cottage,Kibo Lane,Karen,Nairobi,0,0,1,0,0,0,1,2,187875.0
+4,Townhouse,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+4,House,Old muthaiga Nairobi,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,350000.0
+4,Townhouse,Chalbi,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,House,,Westlands,Nairobi,0,0,1,0,0,0,0,1,500000.0
+6,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Maisonette,Kyuna Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,310000.0
+4,House,Farasi close,Westlands,Nairobi,0,0,0,0,0,0,1,1,310000.0
+5,Villa,Rimpa,Ongata Rongai,Kajiado,0,1,0,0,0,0,0,1,100000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,1,0,0,1,340000.0
+5,House,,Karen,Nairobi,0,0,1,0,0,0,0,1,450000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,House,Mukoma road,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+3,Bungalow,Kikuyu Town,Kikuyu,Kiambu,0,0,0,0,1,0,0,1,100000.0
+4,Villa,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Villa,nyali,Nyali,Mombasa,1,0,0,0,0,1,0,2,280000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,off ndege road,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,O,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Villa,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,160000.0
+5,Villa,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Kencom Sacco,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,200000.0
+1,House,Rosslyn,Westlands,Nairobi,1,0,0,0,0,0,0,1,130000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,1,0,1,280000.0
+4,Townhouse,Kikuyu Town,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,60000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,House,Karen fairacres Road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,1,1,175000.0
+5,Townhouse,off langata road,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,1,0,2,350000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+2,Cottage,Bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+5,Townhouse,Rosslyn lone tree Nairobi,Westlands,Nairobi,1,0,0,0,0,0,0,1,530000.0
+6,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,430000.0
+4,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,Townhouse,Kikuyu Town,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,65000.0
+4,Townhouse,Glory road,Westlands,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,1,0,0,1,0,2,390000.0
+4,Townhouse,,Ridgeways,Nairobi,1,0,0,0,0,0,0,1,300000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,Villa,Runda Evergreen,Westlands,Nairobi,0,1,0,0,0,0,0,1,375000.0
+4,House,,Thika Road,Nairobi,1,0,0,0,0,0,0,1,230000.0
+5,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,480000.0
+3,Bungalow,,Karen,Nairobi,0,0,0,0,0,0,0,0,80000.0
+4,Villa,Maziwa,Lavington,Nairobi,0,0,0,0,0,1,0,1,270000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,250000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,140000.0
+1,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,150000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,460000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,1,0,0,1,190000.0
+4,Townhouse,Peponi Road,Westlands,Nairobi,0,0,0,1,0,0,0,1,200000.0
+3,House,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,160000.0
+4,House,Fourways Junction Estate,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,158000.0
+4,Bungalow,Mountain View,Westlands,Nairobi,0,0,0,0,1,0,1,2,130000.0
+6,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+3,House,Tigoni,Limuru,Kiambu,0,0,0,0,0,0,0,0,150000.0
+4,Bungalow,Kerarapon road,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+4,Townhouse,Kyuna Nairobi,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,220000.0
+3,Bungalow,Malaa,Kamulu Joska Malaa,Machakos,0,0,0,1,0,0,0,1,35000.0
+3,Townhouse,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,Townhouse,Karen Royale road,Karen,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,House,Karen plain,Karen,Nairobi,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,1,0,1,500000.0
+4,House,Red Hill,Westlands,Nairobi,0,0,0,0,0,0,1,1,250000.0
+3,House,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,396000.0
+2,House,Nyari,Westlands,Nairobi,0,0,1,0,0,0,0,1,140000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+1,Cottage,Kitisuru,Westlands,Nairobi,0,0,1,0,0,0,0,1,70000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+7,House,Karen brooks,Karen,Nairobi,0,0,0,0,0,0,0,0,260000.0
+5,House,Riara Road,Lavington,Nairobi,0,1,0,0,0,0,0,1,230000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+3,House,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+3,House,Muthaiga North,Muthaiga,Nairobi,0,0,1,0,0,0,0,1,150000.0
+4,House,Garden Estate Road,Roysambu,Nairobi,0,0,0,0,0,1,0,1,275000.0
+5,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,430000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,1,0,1,0,2,650000.0
+4,House,LANGATA SOUTH RD,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+5,House,,Ruiru,Kiambu,0,1,0,0,0,0,0,1,100000.0
+5,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,180000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,220000.0
+2,House,Fair Acres,Karen,Nairobi,0,0,0,0,0,0,0,0,60000.0
+4,Villa,,Kiambu Road,Kiambu,1,0,0,0,1,0,0,2,160000.0
+5,Maisonette,Mtwapa,Aloo drive,Kilifi,0,0,0,0,0,0,0,0,60000.0
+3,Bungalow,Lonetree,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,1,0,0,1,250000.0
+4,Villa,Fourways Junction,Kiambu Road,Kiambu,1,0,0,0,0,0,0,1,110000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,500000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,250000.0
+5,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+1,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,60000.0
+4,House,Kyuna Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,450000.0
+5,House,O,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,185000.0
+4,Villa,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,320000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,230000.0
+2,House,Mukoma road,Karen,Nairobi,0,0,0,0,0,0,1,1,40000.0
+4,House,Mukoma road,Karen,Nairobi,0,0,0,0,0,0,0,0,220000.0
+1,House,Owashika road,Lavington,Nairobi,0,0,0,0,0,0,0,0,40000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,80000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,1,0,0,1,150000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,250000.0
+3,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,180000.0
+3,Townhouse,Parklands,Westlands,Nairobi,0,0,1,0,0,0,0,1,120000.0
+5,House,Karen bomas of kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,Townhouse,A 70,Lavington,Nairobi,0,0,0,1,0,0,0,1,180000.0
+5,House,Bomas of Kenya,Karen,Nairobi,1,0,0,0,0,0,0,1,450000.0
+4,Maisonette,Nyali Area,Nyali,Mombasa,0,0,0,0,1,0,0,1,120000.0
+5,Villa,,Karen Hardy,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,Grevillea grove,Westlands,Nairobi,1,0,1,0,0,0,0,2,260000.0
+4,Townhouse,,Muthaiga,Nairobi,0,0,0,0,0,0,0,0,470000.0
+4,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,1,3,450000.0
+4,House,Lake View,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,grevillia groove,Westlands,Nairobi,1,0,0,0,0,0,0,1,260000.0
+2,Cottage,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,1,2,250000.0
+2,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,60000.0
+4,Townhouse,Ngong road,Kilimani,Nairobi,0,0,0,0,0,0,0,0,100000.0
+4,Townhouse,Loresho,Westlands,Nairobi,0,0,0,0,1,0,0,1,220000.0
+2,House,Ngong Road,Karen,Nairobi,0,0,0,0,0,0,0,0,50000.0
+4,Villa,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,175000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,220000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,160000.0
+4,Townhouse,23 04002 RT 0411p,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+5,House,Karen twiga road,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+6,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,130000.0
+1,House,Fair Acres,Karen,Nairobi,0,0,0,0,0,0,1,1,35000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,210000.0
+5,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,0,0,0,0,1,350000.0
+5,Townhouse,Lavington Green,Lavington,Nairobi,0,0,0,0,0,0,0,0,210000.0
+4,Villa,,Lavington,Nairobi,0,0,0,0,1,0,0,1,330000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,600000.0
+5,Villa,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Ndenge road,Karen,Nairobi,0,0,0,0,0,0,0,0,550000.0
+3,House,Karen,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+3,House,,Langata,Nairobi,0,1,0,0,0,0,0,1,80000.0
+4,Townhouse,Kihingo/kirawa road,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,House,Riverside,Westlands,Nairobi,0,0,0,0,0,0,0,0,190000.0
+4,House,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+1,House,Ndenge road,Karen,Nairobi,0,0,1,0,0,0,0,1,80000.0
+4,House,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,1,1,300000.0
+4,Townhouse,0227m,Westlands,Nairobi,0,0,0,0,0,0,0,0,230000.0
+3,Townhouse,,Westlands,Nairobi,0,0,0,0,0,1,0,1,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,1,0,0,0,1,330000.0
+5,House,nyali,Nyali,Mombasa,0,0,0,0,1,0,0,1,130000.0
+4,Bungalow,Valley Arcade,Lavington,Nairobi,0,0,0,0,0,0,1,1,200000.0
+5,House,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+6,Townhouse,0324m/0405p,Lavington,Nairobi,0,0,1,0,0,1,0,2,375000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,390000.0
+5,Villa,,Lavington,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,Villa,Nyali Area,Nyali,Mombasa,0,0,1,0,0,0,0,1,25000.0
+3,House,Fourways Junction Estate,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,108000.0
+4,House,Thigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Villa,Muthangari Close,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,Townhouse,kiambu road,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+2,Townhouse,Loitoktok,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,85000.0
+4,Villa,Diani Beach,Diani,Kwale,0,0,0,0,0,0,0,0,45000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,200000.0
+3,Maisonette,Eden Ville,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,120000.0
+4,Maisonette,,Karen,Nairobi,1,0,1,0,0,0,0,2,350000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,130000.0
+3,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+5,Townhouse,Westland Nairobi,Westlands,Nairobi,0,0,0,0,0,0,1,1,270000.0
+5,House,Kitisuru,Westlands,Nairobi,0,1,0,0,0,0,0,1,450000.0
+5,House,Mageta,Lavington,Nairobi,0,0,0,0,0,0,0,0,600000.0
+5,House,Ololua estate,Karen,Nairobi,0,0,1,0,0,0,0,1,400000.0
+2,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,130000.0
+4,Townhouse,Kencom Sacco Homes,Westlands,Nairobi,0,0,0,1,0,0,0,1,200000.0
+5,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,Lavington Green,Lavington,Nairobi,0,0,0,1,0,0,0,1,485000.0
+4,House,Runda Groove,Westlands,Nairobi,0,0,0,0,0,0,1,1,290000.0
+6,House,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,,Karen,Nairobi,0,0,0,0,1,0,0,1,410000.0
+4,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,,Lavington,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,Townhouse,,Lavington,Nairobi,0,1,0,1,0,0,0,2,180000.0
+6,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Karen kcb,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Villa,,Westlands,Nairobi,0,0,0,0,0,1,0,1,450000.0
+5,House,Bogani,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+3,House,Grevillea grove,Westlands,Nairobi,1,0,0,0,0,0,0,1,350000.0
+4,Townhouse,Kihingo/kirawa road,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+4,Villa,A 70,Westlands,Nairobi,0,1,0,1,0,0,0,2,270000.0
+4,Townhouse,Off Spring Valley Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,Villa,Kitisuru,Westlands,Nairobi,0,0,0,0,0,1,0,1,400000.0
+4,House,Mimosa Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,House,karen,Karen,Nairobi,0,0,1,0,0,0,0,1,200000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,260000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,1,0,0,0,1,0,2,200000.0
+2,Cottage,Langata south road,Karen,Nairobi,0,0,0,0,0,0,0,0,55000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,Townhouse,Oakwood Springs,Roysambu,Nairobi,0,0,0,0,0,0,0,0,120000.0
+4,Townhouse,shanzu,Mombasa Island,Mombasa,0,0,0,0,0,0,0,0,80000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,House,Windsor Park,Ridgeways,Nairobi,0,0,1,0,0,0,0,1,450000.0
+4,House,Westlands Area,Westlands,Nairobi,1,0,1,0,0,0,0,2,270000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+3,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,150000.0
+5,Townhouse,,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+3,Townhouse,,Kiambu Road,Kiambu,0,0,0,0,0,0,0,0,110000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+4,Townhouse,,Kiambu Road,Kiambu,0,0,1,0,0,0,0,1,350000.0
+4,Villa,Ngecha Road,Westlands,Nairobi,0,0,0,0,1,0,0,1,600000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,1,0,0,0,0,1,550000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,150000.0
+2,Cottage,Mbagathi Ridge,Karen,Nairobi,0,0,0,0,0,0,1,1,204654.0
+4,House,Karen area,Karen,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Karen,Ndege Road,Nairobi,0,0,0,0,0,0,0,0,600000.0
+10,Townhouse,Kasuku Centre,Kileleshwa,Nairobi,0,0,1,0,0,1,0,2,1200000.0
+4,Townhouse,Runda Gardens,Westlands,Nairobi,0,0,0,1,0,0,1,2,200000.0
+3,Townhouse,,Kilimani,Nairobi,0,1,0,0,0,0,0,1,166000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,1,0,1,475000.0
+4,House,,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,20000.0
+6,House,,Westlands,Nairobi,0,0,0,0,0,1,0,1,1200000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,Thome,Roysambu,Nairobi,0,0,0,0,0,0,0,0,130000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,Townhouse,,Thika Road,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,95000.0
+4,House,Karen kcb,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,moyne drive,Nyali,Mombasa,0,0,0,0,1,1,0,2,230000.0
+4,House,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,130000.0
+3,Cottage,Windy Ridge,Karen,Nairobi,0,0,0,0,0,0,0,0,135000.0
+7,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,600000.0
+3,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,85000.0
+5,Townhouse,Lower kabete rd Nairobi,Westlands,Nairobi,1,0,0,0,0,1,0,2,700000.0
+2,House,Bongani road,Karen,Nairobi,0,0,0,0,0,0,0,0,40000.0
+4,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,280000.0
+5,Townhouse,Kabasirian Avenue,Lavington,Nairobi,0,0,0,0,0,0,0,0,380000.0
+4,House,Fourways Junction Estate,Kiambu Road,Kiambu,0,1,0,0,0,0,0,1,136000.0
+5,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,450000.0
+5,House,,Karen,Nairobi,0,0,0,0,0,0,1,1,250000.0
+5,Townhouse,Runda,Westlands,Nairobi,0,0,0,0,1,0,0,1,320000.0
+4,Maisonette,Acacia,Ongata Rongai,Kajiado,0,0,0,0,0,0,0,0,80000.0
+5,House,,Muthaiga,Nairobi,0,0,0,0,0,0,1,1,250000.0
+4,Townhouse,Westlands Area,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Ridgeways,Nairobi,0,0,0,0,0,0,0,0,250000.0
+2,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,Thome,Roysambu,Nairobi,0,0,0,0,0,0,1,1,135000.0
+5,House,Gigiri,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,lavington,Lavington,Nairobi,0,1,0,1,0,0,0,2,240000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+2,Cottage,Bomas of Kenya,Karen,Nairobi,0,0,0,0,0,0,0,0,90000.0
+3,House,miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,140000.0
+4,House,Runda Grove,Westlands,Nairobi,0,0,0,0,0,1,0,1,350000.0
+2,House,Silanga road,Karen,Nairobi,0,0,0,0,0,0,0,0,45000.0
+4,House,,Westlands,Nairobi,0,0,0,0,0,0,0,0,240000.0
+4,Townhouse,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Villa,Sultan Palace,Kikambala,Kilifi,0,0,0,0,0,1,0,1,100000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+5,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,Townhouse,Kyuna,Westlands,Nairobi,0,0,0,0,0,0,0,0,260000.0
+2,House,Karura,Westlands,Nairobi,0,1,0,0,0,0,0,1,135000.0
+4,House,Karura,Westlands,Nairobi,0,1,0,0,0,0,0,1,180000.0
+5,House,,Thika Road,Nairobi,0,0,0,0,0,0,0,0,130000.0
+4,House,,Kiambu Road,Kiambu,0,0,0,0,0,1,0,1,80000.0
+4,House,Kikuyu Town,Kikuyu,Kiambu,0,0,0,0,0,0,0,0,75000.0
+4,Townhouse,karen,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,Townhouse,Kerarapon road,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+6,Townhouse,,Karen,Nairobi,0,0,0,0,0,0,0,0,300000.0
+4,House,City Park Link Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,120000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,250000.0
+5,House,Runda,Westlands,Nairobi,0,0,1,0,0,0,0,1,450000.0
+4,House,,Kilimani,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,House,23 03024 RR 0322p/0401p,Kileleshwa,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,330000.0
+4,Villa,Windsor,Roysambu,Nairobi,0,0,1,0,0,0,0,1,580000.0
+4,House,Nyali Area,Nyali,Mombasa,0,0,0,0,0,0,0,0,200000.0
+4,Townhouse,KCB Leadership,Karen,Nairobi,0,0,0,0,0,0,0,0,270000.0
+4,Townhouse,karen dagoreti Road,Karen,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,Townhouse,0306p/0327p,Westlands,Nairobi,0,0,1,0,0,1,0,2,400000.0
+3,Maisonette,Nyali Area,Nyali,Mombasa,0,0,1,0,0,0,0,1,15000.0
+4,Townhouse,,Thika,Kiambu,0,0,0,0,0,0,0,0,60000.0
+4,Townhouse,Kerarapon road,Karen,Nairobi,0,0,0,0,0,0,0,0,235000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,450000.0
+4,House,Peponi Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,,Vipingo,Kilifi,1,0,0,0,0,0,0,1,270000.0
+5,Villa,,Vipingo,Kilifi,1,0,1,0,0,0,0,2,350000.0
+1,House,Njumbi Rd,Lavington,Nairobi,0,0,1,0,0,0,1,2,170000.0
+5,Townhouse,Rosslyn,Westlands,Nairobi,0,0,0,0,0,0,0,0,550000.0
+2,House,Karen Langata Road,Karen,Nairobi,0,0,0,0,0,0,0,0,70000.0
+3,Maisonette,,Vipingo,Kilifi,0,1,0,0,0,0,0,1,110000.0
+5,Villa,Nyali Area,Nyali,Mombasa,1,0,0,0,0,0,0,1,130000.0
+3,Bungalow,,Lavington,Nairobi,0,0,0,0,0,0,1,1,210000.0
+5,Townhouse,Lower Kabete,Westlands,Nairobi,0,0,0,0,0,0,0,0,300000.0
+5,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,375000.0
+4,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,250000.0
+4,Villa,Loresho,Westlands,Nairobi,0,0,0,0,0,0,0,0,200000.0
+5,House,Nyari,Westlands,Nairobi,0,0,0,0,0,0,1,1,350000.0
+4,Villa,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,350000.0
+4,House,,Karen,Nairobi,0,0,1,0,0,0,0,1,270000.0
+5,Townhouse,Spring Valley,Westlands,Nairobi,0,0,0,0,0,0,0,0,380000.0
+5,Townhouse,,Lavington,Nairobi,0,0,0,0,0,0,0,0,310000.0
+4,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,290000.0
+3,Bungalow,,Lavington,Nairobi,0,0,0,0,0,0,1,1,260000.0
+5,Villa,Nyali Area,Nyali,Mombasa,0,0,1,0,1,0,0,2,20000.0
+4,House,Nyali Area,Nyali,Mombasa,0,1,0,0,1,0,0,2,200000.0
+4,House,Kitisuru,Westlands,Nairobi,0,0,0,0,1,0,0,1,458280.0
+4,House,Nyali Area,Nyali,Mombasa,1,0,0,0,0,0,0,1,87000.0
+4,Townhouse,,Ngong,Kajiado,0,1,0,0,0,0,0,1,60000.0
+4,House,Nyali Area,Nyali,Mombasa,1,1,0,0,0,0,0,2,180000.0
+4,Villa,Nyali Area,Nyali,Mombasa,0,0,1,0,0,0,0,1,25000.0
+3,Villa,,Vipingo,Kilifi,0,1,1,0,0,0,0,2,22500.0
+8,House,Brookside,Westlands,Nairobi,0,0,0,0,0,0,0,0,400000.0
+2,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,0,0,160000.0
+5,House,Kirawa Road,Westlands,Nairobi,0,0,0,0,0,0,0,0,310000.0
+1,House,Runda,Westlands,Nairobi,0,0,0,0,0,0,1,1,50000.0
+5,House,1 miotoni road,Karen,Nairobi,0,0,0,0,0,0,0,0,380000.0

@@ -29,7 +29,7 @@ def build_schema(allowed_counties):
             "area": Column(str, nullable=False),
 
             # TODO: "county" -> text, must be in allowed_counties
-            "county": Column(str, Check.isin(allowed_counties),
+            "county": Column(str, Check.isin(allowed_counties)),
 
             # Every amenity flag must be 0 or 1. (The ** unpacks a dict into this dict.)
             **{c: flag for c in FLAG_COLS},
