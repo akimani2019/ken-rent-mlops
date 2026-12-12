@@ -1,0 +1,6 @@
+beds,type,estate,area,county,has_pool,has_dsq,furnished,all_ensuite,gated,premium_words,has_garden,amenity_count,price_ksh
+4,House,Dagoretti Road,Karen,Nairobi,0,0,0,0,0,0,1,1,300000.0
+5,Townhouse,Garden Estate,Roysambu,Nairobi,0,0,0,0,0,0,0,0,170000.0
+4,House,Nyali Area,Nyali,Mombasa,0,0,1,0,0,0,0,1,350000.0
+4,House,O,Karen,Nairobi,0,0,0,0,0,0,0,0,400000.0
+4,Bungalow,Kamura,Ongata Rongai,Kajiado,0,1,0,0,0,0,0,1,50000.0

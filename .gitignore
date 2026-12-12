@@ -4,4 +4,6 @@ config/
 plugins/
 __pycache__/
 data/raw.csv
-data.clean.csv
+data/clean.csv
+data/train.csv
+data/test.csv
