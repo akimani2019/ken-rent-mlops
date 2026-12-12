@@ -51,7 +51,6 @@ x-airflow-common:
   # and uncomment the "build" line below, Then run `docker-compose build` to build the images.
   # CHANGED: we build our own image (see Dockerfile) so mlflow, scikit-learn etc. are installed.
   image: kenya-rent-airflow:3.4.1
-  build: .
   env_file:
     - ${ENV_FILE_PATH:-.env}
   environment:
