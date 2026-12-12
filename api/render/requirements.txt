@@ -1,0 +1,9 @@
+# Model libraries: EXACTLY the versions printed by api/export_model.py,
+# so the exported model.joblib loads as-is.
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==3.1.2
+joblib
+# Web API
+fastapi
+uvicorn

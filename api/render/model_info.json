@@ -1,0 +1,23 @@
+{
+  "model_name": "kenya-rent-model",
+  "model_version": "1",
+  "mlflow_run_id": "f4fea45df466409585eaedb4976ff61e",
+  "params": {
+    "model": "gradient_boosting",
+    "n_estimators": "300",
+    "max_depth": "3",
+    "learning_rate": "0.05",
+    "n_train": "1444",
+    "n_test": "361"
+  },
+  "metrics": {
+    "rmse": 104841.80311062954,
+    "mae": 74872.85970889669,
+    "r2": 0.5130048811158852
+  },
+  "library_versions": {
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
