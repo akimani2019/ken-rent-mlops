@@ -1,0 +1,52 @@
+area,county,confidence,note
+Westlands,Nairobi,high,
+Westlands Area,Nairobi,high,normalise to Westlands
+Karen,Nairobi,high,
+Karen Hardy,Nairobi,high,part of Karen
+Ndege Road,Nairobi,high,in Karen
+Miotoni,Nairobi,high,in Karen
+Lavington,Nairobi,high,
+Kileleshwa,Nairobi,high,
+Muthaiga,Nairobi,high,
+Kilimani,Nairobi,high,
+Ridgeways,Nairobi,high,
+Roysambu,Nairobi,high,
+Langata,Nairobi,high,
+Ngong Road,Nairobi,high,
+Brookside,Nairobi,high,
+Kyuna,Nairobi,high,
+Dennis Pritt,Nairobi,high,
+South B,Nairobi,high,
+South C,Nairobi,high,
+Waithaka,Nairobi,high,
+Thika Road,Nairobi,medium,road crosses into Kiambu; the one named estate (Garden City) is in Nairobi
+Kiambu Road,Kiambu,medium,road starts in Nairobi; most estates (e.g. Fourways Junction) are on the Kiambu side
+Ruiru,Kiambu,high,
+Kikuyu,Kiambu,high,
+Limuru,Kiambu,high,estates are Tigoni / Rironi / Redhill
+limuru road,Kiambu,high,the one listing is in Redhill
+Redhill,Kiambu,high,
+Thika,Kiambu,high,
+Kiambu Town,Kiambu,high,
+Githunguri,Kiambu,high,
+Kenyatta Road,Kiambu,high,in Juja off Thika Road
+Eastern ByPass,Kiambu,high,the one listing is in Ruiru
+Nyali,Mombasa,high,
+Nyali Area,Mombasa,high,normalise to Nyali
+Shanzu,Mombasa,high,
+Bamburi,Mombasa,high,
+Mombasa Island,Mombasa,high,
+Mtwapa,Kilifi,high,
+Aloo drive,Kilifi,high,the one listing is in Mtwapa
+Vipingo,Kilifi,high,
+Kikambala,Kilifi,high,
+Diani,Kwale,high,
+Ukunda,Kwale,high,
+Kitengela,Kajiado,high,
+Ngong,Kajiado,high,
+Ongata Rongai,Kajiado,high,
+Syokimau,Machakos,high,
+Athi River,Machakos,high,
+Kamulu Joska Malaa,Machakos,medium,mixed label: Kamulu is Nairobi but Joska and Malaa are Machakos; map by estate (the one listing is in Malaa)
+Nakuru,Nakuru,high,
+Nanyuki,Laikipia,high,
