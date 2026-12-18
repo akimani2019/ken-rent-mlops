@@ -33,7 +33,7 @@ kenya-rent-mlops/
 ├── requirements.txt      # the extra libraries the Dockerfile installs
 ├── .env                  # AIRFLOW_UID=50000 (needed by Airflow on Windows)
 ├── dags/
-│   └── hello_pipeline.py # the test DAG for today
+│   └── kenya_rent_pipeline.py # the main DAG file
 ├── src/                  # our pipeline code goes here in Part 2 (clean.py, validate.py, train.py ...)
 ├── data/                 # houses-for-rent.json + area_county_lookup.csv
 ├── api/                  # the FastAPI app, in Part 4
@@ -55,7 +55,7 @@ Docker Compose mounts `dags/`, `src/` and `data/` into the Airflow containers, s
 
 ## Step 1: Put the folder in place
 
-Unzip `kenya-rent-mlops.zip` to a short path without spaces, e.g. `C:\projects\kenya-rent-mlops`. Then open **PowerShell** there:
+Create a folder (e.g. `C:\projects\kenya-rent-mlops`) then copy the code there. Open **PowerShell** there:
 
 ```powershell
 cd C:\projects\kenya-rent-mlops
@@ -93,7 +93,7 @@ docker compose ps
 
 ## Step 6: Run the test DAG
 
-1. In Airflow, open **Dags**. You should see `hello_pipeline`. If not, wait a minute: Airflow scans the `dags/` folder periodically.
+1. In Airflow, open **Dags**. You should see `kenya_rent_pipeline`. If not, wait a minute: Airflow scans the `dags/` folder periodically.
 2. Click the **toggle** next to it to unpause it (new DAGs start paused).
 3. Click **Trigger** (the play button) and confirm.
 4. Open the DAG and look at the **Grid** view: two boxes, `say_hello` then `log_to_mlflow`, turning green.
@@ -101,7 +101,7 @@ docker compose ps
 
 ## Step 7: Check MLflow
 
-Refresh http://localhost:5000. You should see an experiment called **smoke-test** with one run, `hello-from-airflow`, with parameter `message = hello` and metric `it_works = 1`.
+Refresh http://localhost:5000. You should see an experiment called **smoke-test** with one test run and metric. 
 
 **If you see that run, your whole stack works:** Airflow ran your code, and your code talked to MLflow. That's the hard part of the setup done.
 
@@ -166,6 +166,3 @@ Codespaces is a Linux machine in the cloud with Docker already installed, opened
 
 ---
 
-## Next: Part 2
-
-Once Step 7 works, tell me. In Part 2 you'll move the notebook's functions into `src/clean.py` and `src/validate.py`, and write the first real DAG with `ingest -> clean -> validate`.
